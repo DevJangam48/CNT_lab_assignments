@@ -1,0 +1,2 @@
+Hello everyone!
+This is my file from the client folder.
